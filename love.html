@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One Question ❤️</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(135deg,#ff6fa5,#ffc3d6);
+color:white;
+}
+
+.container{
+padding:20px;
+}
+
+h2{
+font-size:24px;
+}
+
+button{
+padding:12px 25px;
+font-size:18px;
+margin:10px;
+border:none;
+border-radius:25px;
+cursor:pointer;
+transition:0.3s;
+}
+
+#yes{
+background:white;
+color:#ff2e7a;
+}
+
+#no{
+background:#333;
+color:white;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+.popup{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+display:none;
+align-items:center;
+justify-content:center;
+}
+
+.popup-box{
+background:white;
+color:#ff2e7a;
+padding:30px;
+border-radius:20px;
+width:85%;
+max-width:320px;
+animation:pop 0.4s ease;
+}
+
+.popup-box button{
+background:#ff2e7a;
+color:white;
+margin-top:15px;
+}
+
+@keyframes pop{
+from{transform:scale(0.5);opacity:0;}
+to{transform:scale(1);opacity:1;}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+<h2>Oru question kekalama? 😊</h2>
+<h2>Neenga enaya love panringala? ❤️</h2>
+
+<button id="yes" onclick="showPopup()">Yes</button> <button id="no" onclick="noClick()">No</button>
+
+</div>
+
+<div class="popup" id="popup1">
+<div class="popup-box">
+<h3>💖 Thank you for choosing me as your life partner 💖</h3>
+<button onclick="nextPopup()">Itha click pannu baby ❤️</button>
+</div>
+</div>
+
+<div class="popup" id="popup2">
+<div class="popup-box">
+<h3>🌸 Happy Women's Day 🌸</h3>
+<p>To the most special girl in my life ❤️</p>
+</div>
+</div>
+
+<script>
+
+function showPopup(){
+document.getElementById("popup1").style.display="flex";
+}
+
+function noClick(){
+document.getElementById("no").innerText="Yes";
+showPopup();
+}
+
+function nextPopup(){
+document.getElementById("popup1").style.display="none";
+document.getElementById("popup2").style.display="flex";
+}
+
+</script>
+
+</body>
+</html>
